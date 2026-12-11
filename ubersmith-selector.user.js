@@ -1,8 +1,12 @@
 // ==UserScript==
 // @name         Ubersmith Shift-Click Select
 // @namespace    ubersmith-shift-select
-// @version      1.1.0
+// @version      1.2.0
 // @description  Restores shift-click range selection of tickets in any Ubersmith ticket list.
+// @author       Qui Le
+// @homepageURL  https://github.com/LEQUI000/user-scripts
+// @updateURL    https://raw.githubusercontent.com/LEQUI000/user-scripts/main/ubersmith-selector.user.js
+// @downloadURL  https://raw.githubusercontent.com/LEQUI000/user-scripts/main/ubersmith-selector.user.js
 // @match        *://*/*admin/supportmgr/*
 // @run-at       document-idle
 // @grant        none
